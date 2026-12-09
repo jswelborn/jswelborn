@@ -28,3 +28,9 @@ Here are some ideas to get you started:
 <img src="https://camo.githubusercontent.com/9c61f1ffc4ff8a49578a48358e32a66aea22e5ba05d8f4cbe7b260cf21868692/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f64657669636f6e732f64657669636f6e2f69636f6e732f6b756265726e657465732f6b756265726e657465732d706c61696e2e737667" width="40">
 <img src="https://camo.githubusercontent.com/e359e4c1248b6ed98eb7c877a833f360bf420fe54daf8f92ac1829420a26a40f/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f64657669636f6e732f64657669636f6e2f69636f6e732f646f636b65722f646f636b65722d706c61696e2d776f72646d61726b2e737667" width="40">
 <img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_64.svg?sanitize=true" width="50">
+
+<br><br>
+
+## GitHub Stats
+
+![GitHub Stats](https://stream-stats.demolab.com?user=jswelborn&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3)
